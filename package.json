@@ -1,0 +1,29 @@
+{
+  "name": "billbox-fullstack",
+  "version": "1.0.0",
+  "description": "BillBox - Web app with Firebase authentication, OCR bill extraction, Firestore storage, and analytics",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:client\" \"npm run dev:server\"",
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "build": "cd client && npm run build",
+    "install:all": "npm install && cd client && npm install && cd ../server && npm install"
+  },
+  "keywords": [
+    "billbox",
+    "ocr",
+    "firebase",
+    "react",
+    "bills",
+    "analytics"
+  ],
+  "author": "BillBox Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "firebase": "^12.4.0"
+  }
+}
